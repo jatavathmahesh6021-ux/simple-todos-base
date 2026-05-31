@@ -1,0 +1,21 @@
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.title {
+  font-family: 'Roboto';
+  color: #000000;
+}
+
+.delete-button {
+  border: 1px solid #ff0b37;
+  background-color: transparent;
+  color: #ff0b37;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  outline: none;
+}
